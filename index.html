@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palle Bazaar — Advanced Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/2910/2910760.png" alt="Logo" width="40" height="40">
+      <h1>Palle Bazaar</h1>
+    </div>
+    <div class="header-controls">
+      <input id="search" type="search" placeholder="Search products...">
+      <select id="category">
+        <option value="all">All</option>
+        <option value="clothing">Clothing</option>
+        <option value="food">Food</option>
+        <option value="crafts">Crafts</option>
+      </select>
+      <button id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <section class="hero">
+      <h2>Support Local, Shop Smart</h2>
+      <p>Discover eco-friendly products directly from artisans and farmers.</p>
+    </section>
+    <section id="products" class="grid"></section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <aside id="cart" class="cart">
+    <h3>Your Cart</h3>
+    <ul id="cart-list"></ul>
+    <div class="cart-footer">
+      <strong>Total: ₹<span id="cart-total">0</span></strong>
+      <button id="checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Palle Bazaar | Powered by HTML, CSS, JS</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
